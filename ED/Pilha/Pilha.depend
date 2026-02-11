@@ -1,0 +1,11 @@
+# depslib dependency file v1.0
+1683403551 source:d:\documents\unesp\2_ano\ed\pilha\main.c
+	<stdio.h>
+	<stdlib.h>
+	<stdbool.h>
+
+1683403552 source:c:\users\lucas\desktop\ed\pilha\main.c
+	<stdio.h>
+	<stdlib.h>
+	<stdbool.h>
+

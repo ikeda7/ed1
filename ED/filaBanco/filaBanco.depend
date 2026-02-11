@@ -1,0 +1,11 @@
+# depslib dependency file v1.0
+1683260116 source:d:\documents\unesp\2_ano\ed\filabanco\main.c
+	<stdio.h>
+	<stdlib.h>
+	<stdbool.h>
+
+1683260118 source:c:\users\lucas\desktop\ed\filabanco\main.c
+	<stdio.h>
+	<stdlib.h>
+	<stdbool.h>
+
