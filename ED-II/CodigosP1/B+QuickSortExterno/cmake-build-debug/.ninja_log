@@ -1,0 +1,9 @@
+# ninja log v5
+1	431	7185146522636938	CMakeFiles/B_QuickSortExterno.dir/main.c.obj	c9703dd94bf262d6
+432	608	7185146524367823	B_QuickSortExterno.exe	b1f2468819dc795
+2	460	7185160033745420	CMakeFiles/B_QuickSortExterno.dir/main.c.obj	c9703dd94bf262d6
+461	644	7185160035546450	B_QuickSortExterno.exe	b1f2468819dc795
+2	438	7185171253494097	CMakeFiles/B_QuickSortExterno.dir/main.c.obj	c9703dd94bf262d6
+438	623	7185171255302651	B_QuickSortExterno.exe	b1f2468819dc795
+2	469	7185173472839904	CMakeFiles/B_QuickSortExterno.dir/main.c.obj	c9703dd94bf262d6
+469	692	7185173475043379	B_QuickSortExterno.exe	b1f2468819dc795

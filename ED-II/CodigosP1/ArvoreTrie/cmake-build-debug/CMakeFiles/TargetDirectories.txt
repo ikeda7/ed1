@@ -1,0 +1,3 @@
+C:/Users/marco/OneDrive/Documentos/Unesp/3 Semestre/ED2/ArvoreTrie/cmake-build-debug/CMakeFiles/ArvoreTrie.dir
+C:/Users/marco/OneDrive/Documentos/Unesp/3 Semestre/ED2/ArvoreTrie/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/marco/OneDrive/Documentos/Unesp/3 Semestre/ED2/ArvoreTrie/cmake-build-debug/CMakeFiles/rebuild_cache.dir
